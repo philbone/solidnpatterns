@@ -1,0 +1,12 @@
+#BlueJ class context
+comment0.target=Rectangulo
+comment0.text=\n\ Write\ a\ description\ of\ class\ Rectangulo\ here.\n\ \n\ @author\ (your\ name)\ \n\ @version\ (a\ version\ number\ or\ a\ date)\n
+comment1.params=ancho_inicial\ alto_inicial
+comment1.target=Rectangulo(float,\ float)
+comment2.params=nuevo_ancho
+comment2.target=void\ setAncho(float)
+comment3.params=nuevo_alto
+comment3.target=void\ setAlto(float)
+comment4.params=
+comment4.target=float\ getArea()
+numComments=5

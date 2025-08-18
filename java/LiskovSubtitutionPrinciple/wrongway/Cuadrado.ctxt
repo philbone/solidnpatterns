@@ -1,0 +1,10 @@
+#BlueJ class context
+comment0.target=Cuadrado
+comment0.text=\n\ Write\ a\ description\ of\ class\ Cuadrado\ here.\n\ \n\ @author\ (your\ name)\ \n\ @version\ (a\ version\ number\ or\ a\ date)\n
+comment1.params=valorLado
+comment1.target=Cuadrado(float)
+comment2.params=nuevo_ancho
+comment2.target=void\ setAncho(float)
+comment3.params=nuevo_alto
+comment3.target=void\ setAlto(float)
+numComments=4
