@@ -10,13 +10,13 @@ public class MainCorrectWay
     public MainCorrectWay(){
         CalculadoraArea calculadora = new CalculadoraArea();
         
-        Rectangulo r = new Rectangulo(5, 3);        
+        Figura r = new Rectangulo(5, 3);        
         System.out.println("Área del rectangulo: " + calculadora.calcularArea(r));        
         
-        Circulo c = new Circulo(3);        
+        Figura c = new Circulo(3);        
         System.out.println("Área del círculo: " + calculadora.calcularArea(c));
         
-        Triangulo t = new Triangulo(5, 3);        
+        Figura t = new Triangulo(5, 3);        
         System.out.println("Área del triangulo: " + calculadora.calcularArea(t));
     }
 }
