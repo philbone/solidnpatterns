@@ -1,0 +1,10 @@
+#BlueJ class context
+comment0.target=Triangulo
+comment0.text=\n\ Write\ a\ description\ of\ class\ Triangulo\ here.\n\ \n\ @author\ (your\ name)\ \n\ @version\ (a\ version\ number\ or\ a\ date)\n
+comment1.params=base_inicial\ altura_inicial
+comment1.target=Triangulo(double,\ double)
+comment2.params=
+comment2.target=double\ getBase()
+comment3.params=
+comment3.target=double\ getAltura()
+numComments=4

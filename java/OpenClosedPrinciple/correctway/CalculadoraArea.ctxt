@@ -1,0 +1,5 @@
+#BlueJ class context
+comment0.target=CalculadoraArea
+comment1.params=figura
+comment1.target=double\ calcularArea(Figura)
+numComments=2
