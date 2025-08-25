@@ -9,7 +9,7 @@ package wrongway;
  */
 public class Rectangulo
 {
-    private double ancho;    
+    protected double ancho;    
     private double altura;
     
     public Rectangulo(double ancho_inicial, double altura_inicial){
