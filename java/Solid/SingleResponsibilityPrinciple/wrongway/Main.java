@@ -2,7 +2,7 @@ package wrongway;
 
 public class Main {
     public static void main(String[] args) {
-        Usuario usuario = new Usuario("Ana", "ana@ejemplo.com");
+        Usuario usuario = new Usuario("Felipe", "felipe@ejemplo.com");
 
         // Validación
         if (usuario.esEmailValido()) {

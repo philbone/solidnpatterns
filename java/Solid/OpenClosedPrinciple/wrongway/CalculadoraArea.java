@@ -10,6 +10,9 @@ public class CalculadoraArea
         } else if (figura instanceof Circulo) {
             Circulo c = (Circulo) figura;
             return Math.PI * c.getRadio() * c.getRadio();
+        }else if(figura instanceof Triangulo){
+            Triangulo t = (Triangulo) figura;
+            return (t.getBase() * t.getAltura())/2;
         }
         throw new IllegalArgumentException("Figura no soportada");
     }

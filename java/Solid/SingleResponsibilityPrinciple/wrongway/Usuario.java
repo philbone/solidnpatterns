@@ -19,7 +19,8 @@ public class Usuario
     
     // 1. Validación de email (lógica de negocio)
     public boolean esEmailValido() {
-        return email != null && email.contains("@");
+        System.out.println("Validando email "+ this.email);
+        return email != null && email.contains("@");        
     }
 
     // 2. Persistencia en base de datos (lógica de acceso a datos)

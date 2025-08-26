@@ -1,13 +1,12 @@
 package correctway;
 
-
 /**
  * Write a description of class Cuadrado here.
  * 
  * @author (your name) 
  * @version (a version number or a date)
  */
-class Cuadrado extends Figura 
+public class Cuadrado extends Figura 
 {
     private int lado;
 

@@ -9,6 +9,7 @@ package correctway;
  */
 public class ValidadorEmail {
     public static boolean esValido(String email) {
+        System.out.println("Validando correo "+ email );
         return email != null && email.contains("@");
     }
 }

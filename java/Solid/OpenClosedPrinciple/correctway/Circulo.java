@@ -17,6 +17,6 @@ public class Circulo implements Figura
 
     @Override
     public double calcularArea() {
-        return Math.PI * radio * radio;
+        return Math.PI * (radio * radio);
     }
 }
