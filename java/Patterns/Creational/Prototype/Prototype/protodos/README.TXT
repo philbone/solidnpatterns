@@ -1,0 +1,1 @@
+Este ejemplo me gusta mucho más. Es más sencillo de entender y de usar.
