@@ -1,6 +1,7 @@
 package printer;
 
-public class PrinterAdapter implements Printer {
+public class PrinterAdapter implements Printer
+{
     private OldPrinter oldPrinter;
 
     public PrinterAdapter(OldPrinter oldPrinter) {
