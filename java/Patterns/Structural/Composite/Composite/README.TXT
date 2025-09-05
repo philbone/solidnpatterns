@@ -1,12 +1,7 @@
-------------------------------------------------------------------------
-This is the project README file. Here, you should describe your project.
-Tell the reader (someone who does not know anything about this project)
-all they need to know. The comments should usually include at least:
-------------------------------------------------------------------------
+El patrón Composite es un patrón estructural que permite tratar de la misma forma
+a objetos individuales y a composiciones de objetos.
 
-PROJECT TITLE:
-PURPOSE OF PROJECT:
-VERSION or DATE:
-HOW TO START THIS PROJECT:
-AUTHORS:
-USER INSTRUCTIONS:
+Es útil cuando tienes una jerarquía en forma de árbol (por ejemplo, carpetas y archivos).
+
+O cuando estás diseñando un sistema que gestiona concursos en el cual los participantes al concurso pueden ser personas individuales o equipos de participantes,
+y te das cuenta que todos los métodos te están quedando duplicados ya que necesitas la versión para un solo concursante, y la versión para un grupo.
